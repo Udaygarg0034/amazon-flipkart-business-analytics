@@ -40,7 +40,6 @@
 - [13. How to Run the Project](#13-how-to-run-the-project)
 - [14. Skills Demonstrated](#14-skills-demonstrated)
 - [15. Conclusion](#15-conclusion)
-- [16. Source Acknowledgement](#16-source-acknowledgement)
 
 ---
 
